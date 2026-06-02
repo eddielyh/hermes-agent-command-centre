@@ -1,0 +1,13 @@
+{
+  "name": "agent-command-centre",
+  "label": "Command Centre",
+  "description": "Pixel-map live control room for Hermes agents: rooms, avatars, sessions, platform status, and shortcuts to Kanban.",
+  "icon": "Activity",
+  "version": "1.0.0",
+  "tab": {
+    "path": "/command-centre",
+    "position": "before:plugins"
+  },
+  "entry": "dist/index.js",
+  "css": "dist/style.css"
+}
